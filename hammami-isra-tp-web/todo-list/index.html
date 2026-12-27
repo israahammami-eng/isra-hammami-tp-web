@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Application To-Do List - TP ESEN La Manouba"
+    />
+    <title>To-Do List | ESEN</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>📝 Ma To-Do List</h1>
+      <p class="subtitle">Organisez vos tâches quotidiennes</p>
+    </header>
+
+    <main>
+      <section class="add-task-section">
+        <form id="task-form">
+          <label for="task-input" class="sr-only">Nouvelle tâche</label>
+          <input
+            type="text"
+            id="task-input"
+            placeholder="Ajouter une nouvelle tâche..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit" id="add-btn">Ajouter</button>
+        </form>
+      </section>
+
+      <nav class="filters" aria-label="Filtres de tâches">
+        <button type="button" class="filter-btn active" data-filter="all">
+          Toutes
+        </button>
+        <button type="button" class="filter-btn" data-filter="active">
+          Actives
+        </button>
+        <button type="button" class="filter-btn" data-filter="completed">
+          Terminées
+        </button>
+      </nav>
+
+      <section class="tasks-section">
+        <ul id="task-list" class="task-list" aria-label="Liste des tâches"></ul>
+
+        <p id="empty-message" class="empty-message">
+          Aucune tâche pour le moment. Ajoutez-en une !
+        </p>
+      </section>
+
+      <footer class="tasks-footer">
+        <p id="task-counter">0 tâche restante</p>
+        <button type="button" id="clear-completed" class="clear-btn">
+          Supprimer terminées
+        </button>
+      </footer>
+    </main>
+
+    <script src="control.js"></script>
+  </body>
+</html>

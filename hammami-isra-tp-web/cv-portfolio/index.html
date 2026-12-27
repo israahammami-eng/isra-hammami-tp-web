@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CV / Portfolio personnel - Étudiant ESEN La Manouba"
+    />
+    <meta name="author" content="Votre Nom" />
+    <title>CV Portfolio — Étudiant ESEN La Manouba</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <nav
+        class="main-nav"
+        role="navigation"
+        aria-label="Navigation principale"
+      >
+        <a href="accueil" class="logo" aria-label="Accueil">
+          <span class="logo-text"
+            >Mon<span class="logo-accent">Portfolio</span></span
+          >
+        </a>
+        <button
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Ouvrir le menu"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <ul id="nav-menu" class="nav-list">
+          <li><a href="accueil">Accueil</a></li>
+          <li><a href="formation">Formation</a></li>
+          <li><a href="experiences">Expériences</a></li>
+          <li><a href="competences">Compétences</a></li>
+          <li><a href="projets">Projets</a></li>
+          <li><a href="contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" aria-label="Basculer le mode sombre/clair">
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="top" role="main">
+      <section id="accueil" class="hero" aria-labelledby="hero-title">
+        <figure class="hero-avatar">
+          <img
+            src="moi.png"
+            alt="Photo de profil "
+            width="180"
+            height="180"
+          />
+        </figure>
+        <div class="hero-content">
+          <p class="hero-greeting">Bonjour, je suis</p>
+          <h1 id="hero-title">hammami isra</h1>
+          <p class="hero-role">
+            Étudiant en Informatique de gestion <strong>ESEN La Manouba</strong>
+          </p>
+          <p class="hero-bio">
+            Passionné par le développement web, les systèmes d'information et
+            l'économie numérique. Je conçois des solutions digitales alliant
+            rigueur technique et expérience utilisateur.
+          </p>
+          <div class="hero-actions">
+            <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+            <a href="#contact" class="btn btn-outline">Me contacter</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="formation" class="section" aria-labelledby="formation-title">
+        <h2 class="section-title">Formation</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Licence en Informatique de Gestion</h3>
+              <p class="timeline-meta">
+                ESEN — La Manouba
+                <time datetime="2023">2026 — Aujourd'hui</time>
+              </p>
+              <p>
+                Cursus axé sur les systèmes d'information, le développement
+                logiciel, les bases de données et l'analyse économique.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Baccalauréat — Sciences Informatiques</h3>
+              <p class="timeline-meta">
+                Lycée rafeha mnihla <time datetime="2022">2024 — 2025</time>
+              </p>
+              <p>
+                Spécialisation en algorithmique, programmation et mathématiques.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Certifications</h3>
+              <p class="timeline-meta">
+                Formations en ligne <time datetime="2024">2025</time>
+              </p>
+              <p>
+                HTML/CSS avancé, JavaScript ES6, Introduction à la
+                cybersécurité.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="experiences"
+        class="section section-alt"
+        aria-labelledby="experiences-title"
+      >
+        <h2 class="section-title">Expériences &amp; Stages</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <header class="card-header">
+              <h3>Stagiaire Développeur Web</h3>
+              <p class="card-meta">
+                Entreprise Ooreedoo— <time datetime="2025-07">Été 2026</time>
+              </p>
+            </header>
+            <p>
+              Conception et développement d'une application interne de gestion
+              de stock en PHP / MySQL.
+            </p>
+            <ul class="card-tags">
+              <li>PHP</li>
+              <li>MySQL</li>
+              <li>Bootstrap</li>
+            </ul>
+          </article>
+          <article class="card">
+            <header class="card-header">
+              <h3>Projet académique — Site e-commerce</h3>
+              <p class="card-meta">
+                ESEN <time datetime="2024-12">Décembre 2026</time>
+              </p>
+            </header>
+            <p>
+              Réalisation d'un site e-commerce en équipe (4 personnes) avec
+              panier, authentification et paiement simulé.
+            </p>
+            <ul class="card-tags">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+          <article class="card">
+            <header class="card-header">
+              <h3>Bénévole — Club informatique ESEN</h3>
+              <p class="card-meta">ESEN <time datetime="2024">2026</time></p>
+            </header>
+            <p>
+              Animation d'ateliers d'initiation au développement web et à
+              l'algorithmique pour les nouveaux étudiants.
+            </p>
+            <ul class="card-tags">
+              <li>Pédagogie</li>
+              <li>Travail d'équipe</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="competences"
+        class="section"
+        aria-labelledby="competences-title"
+      >
+        <h2 class="section-title">Compétences</h2>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>Techniques</h3>
+            <dl class="skills-list">
+              <div class="skill-item" data-level="85">
+                <dt>HTML5 / CSS3</dt>
+                <dd>
+                  <span
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="85"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="HTML5 / CSS3 : 85 %"
+                    ><span class="skill-fill"></span
+                  ></span>
+                </dd>
+              </div>
+              <div class="skill-item" data-level="75">
+                <dt>JavaScript</dt>
+                <dd>
+                  <span
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="75"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="JavaScript : 75 %"
+                    ><span class="skill-fill"></span
+                  ></span>
+                </dd>
+              </div>
+              <div class="skill-item" data-level="70">
+                <dt>PHP / MySQL</dt>
+                <dd>
+                  <span
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="70"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="PHP / MySQL : 70 %"
+                    ><span class="skill-fill"></span
+                  ></span>
+                </dd>
+              </div>
+              <div class="skill-item" data-level="65">
+                <dt>Python</dt>
+                <dd>
+                  <span
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="65"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="Python : 65 %"
+                    ><span class="skill-fill"></span
+                  ></span>
+                </dd>
+              </div>
+            </dl>
+          </div>
+          <div class="skill-category">
+            <h3>Transversales</h3>
+            <dl class="skills-list">
+              <div class="skill-item" data-level="90">
+                <dt>Travail d'équipe</dt>
+                <dd>
+                  <span
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="90"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="Travail d'équipe : 90 %"
+                    ><span class="skill-fill"></span
+                  ></span>
+                </dd>
+              </div>
+              <div class="skill-item" data-level="80">
+                <dt>Résolution de problèmes</dt>
+                <dd>
+                  <span
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="80"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="Résolution de problèmes : 80 %"
+                    ><span class="skill-fill"></span
+                  ></span>
+                </dd>
+              </div>
+              <div class="skill-item" data-level="85">
+                <dt>Communication</dt>
+                <dd>
+                  <span
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="85"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="Communication : 85 %"
+                    ><span class="skill-fill"></span
+                  ></span>
+                </dd>
+              </div>
+              <div class="skill-item" data-level="75">
+                <dt>Gestion du temps</dt>
+                <dd>
+                  <span
+                    class="skill-bar"
+                    role="progressbar"
+                    aria-valuenow="75"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="Gestion du temps : 75 %"
+                    ><span class="skill-fill"></span
+                  ></span>
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+  
+      <section
+        id="projets"
+        class="section section-alt"
+        aria-labelledby="projets-title"
+      >
+        <h2 class="section-title">Projets</h2>
+        <div class="cards-grid projects-grid">
+          <article class="card project-card">
+            <figure class="project-media">
+              <img
+                src="1.png"
+                alt="Aperçu du site e-commerce"
+                width="400"
+                height="250"
+                loading="lazy"
+              />
+            </figure>
+            <h3>Site E-commerce</h3>
+            <p>
+              Boutique en ligne responsive avec gestion de panier et simulation
+              de paiement.
+            </p>
+            <ul class="card-tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+          <article class="card project-card">
+            <figure class="project-media">
+              <img
+                src="2.png"
+                alt="Aperçu de l'application de gestion"
+                width="400"
+                height="250"
+                loading="lazy"
+              />
+            </figure>
+            <h3>Application de gestion</h3>
+            <p>
+              Outil interne de gestion de stock avec interface d'administration
+              et rapports PDF.
+            </p>
+            <ul class="card-tags">
+              <li>PHP</li>
+              <li>MySQL</li>
+            </ul>
+          </article>
+          <article class="card project-card">
+            <figure class="project-media">
+              <img
+                src="3.png"
+                alt="Aperçu du portfolio personnel"
+                width="400"
+                height="250"
+                loading="lazy"
+              />
+            </figure>
+            <h3>Portfolio personnel</h3>
+            <p>
+              Ce site même ! Conçu en HTML5 sémantique, CSS pur et JavaScript
+              vanilla.
+            </p>
+            <ul class="card-tags">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JS</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section" aria-labelledby="contact-title">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-wrapper">
+          <aside class="contact-info">
+            <h3>Coordonnées</h3>
+            <address>
+              <p>
+                <strong>Email :</strong>
+                <a href="mailto:contact@exemple.tn">israahammami2012@gmail.com/a>
+              </p>
+              <p>
+                <strong>Téléphone :</strong>
+                <a href="tel:+21600000000">+216 21 247 506</a>
+              </p>
+              <p><strong>Localisation :</strong> MNIHLA ,Ariana</p>
+            </address>
+            <ul class="social-list" aria-label="Réseaux sociaux">
+              <li><a href="https://www.linkedin.com/in/israa-hammami-077865441/" aria-label="Profil LinkedIn">LinkedIn</a></li>
+              <li><a href="https://github.com/israahammami2012-crypto" aria-label="Profil GitHub">GitHub</a></li>
+            </ul>
+          </aside>
+
+          <form
+            id="contact-form"
+            class="contact-form"
+            novalidate
+            aria-label="Formulaire de contact"
+          >
+            <h3>Envoyez-moi un message</h3>
+
+            <div class="form-group">
+              <label for="name"
+                >Nom complet
+                <span class="required" aria-hidden="true">*</span></label
+              >
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+                minlength="2"
+                aria-required="true"
+              />
+              <p
+                class="form-error"
+                id="name-error"
+                role="alert"
+                aria-live="polite"
+              ></p>
+            </div>
+
+            <div class="form-group">
+              <label for="email"
+                >Adresse email
+                <span class="required" aria-hidden="true">*</span></label
+              >
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+                aria-required="true"
+              />
+              <p
+                class="form-error"
+                id="email-error"
+                role="alert"
+                aria-live="polite"
+              ></p>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Sujet</label>
+              <input type="text" id="subject" name="subject" maxlength="100" />
+            </div>
+
+            <div class="form-group">
+              <label for="message"
+                >Message
+                <span class="required" aria-hidden="true">*</span></label
+              >
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+                minlength="10"
+                aria-required="true"
+              ></textarea>
+              <p
+                class="form-error"
+                id="message-error"
+                role="alert"
+                aria-live="polite"
+              ></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              Envoyer le message
+            </button>
+            <p
+              class="form-status"
+              id="form-status"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <p>
+        &copy; <time datetime="2026">2026</time> — hammami isra. Tous droits
+        réservés.
+      </p>
+      <p>
+        TP universitaire —
+        <abbr title="École Supérieure de l'Économie Numérique">ESEN</abbr> La
+        Manouba
+      </p>
+    </footer>
+
+    <button
+      id="back-to-top"
+      class="back-to-top"
+      aria-label="Revenir en haut de page"
+      hidden
+    >
+      <span aria-hidden="true">↑</span>
+    </button>
+
+    <script src="control.js"></script>
+  </body>
+</html>
